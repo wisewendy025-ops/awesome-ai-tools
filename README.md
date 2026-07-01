@@ -90,6 +90,10 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 ### Writing assistants
 
 *For a more complete list of AI writing assistants visit: [Awesome AI Writing](https://github.com/xaramore/awesome-ai-writing)*
+### Grant Writing
+
+- [GrantDraft](https://getgrantdraft.com) - AI grant writing assistant for small nonprofits. RFP-aware drafting, honest `[INSERT: …]` placeholders instead of fabricated stats, built-in reviewer critique, Word export. Free trial, then $29/mo or $99/mo.
+
 
 - [Jasper](https://www.jasper.ai/) - Create content faster with artificial intelligence.
 - [Compose AI](https://www.compose.ai/) - Compose AI is a free Chrome extension that cuts your writing time by 40% with AI-powered autocompletion.
